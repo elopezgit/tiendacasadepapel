@@ -1,0 +1,86 @@
+:root {
+  /* ===================================================
+     PALETA — LA CASA DE PAPEL · LIGHT MODE
+     Blanco papel · Rojo fuego · Grises suaves
+  =================================================== */
+
+  /* Rojo principal (del logo) */
+  --red:          #e30000;
+  --red-dark:     #b50000;
+  --red-deep:     #850000;
+  --red-light:    #ff2a2a;
+  --red-pale:     #fff0f0;
+  --red-glow:     rgba(227,0,0,0.22);
+
+  /* Blancos y fondos claros */
+  --white:        #ffffff;
+  --bg-void:      #f8f7f7;
+  --bg-deep:      #f2f1f1;
+  --bg-surface:   #ffffff;
+  --bg-card:      #ffffff;
+  --bg-card-hover:#fff7f7;
+  --bg-glass:     rgba(0,0,0,0.025);
+  --bg-glass-hover:rgba(0,0,0,0.05);
+
+  /* Texto sobre blanco */
+  --text-white:   #1a1a1a;
+  --text-soft:    #444444;
+  --text-muted:   #888888;
+  --text-ghost:   #c0b8b8;
+
+  /* Bordes */
+  --border:        rgba(0,0,0,0.09);
+  --border-glow:   rgba(227,0,0,0.3);
+  --border-card:   rgba(0,0,0,0.07);
+
+  /* Gradientes */
+  --grad-primary: linear-gradient(135deg, #e30000 0%, #900000 100%);
+  --grad-fire:    linear-gradient(135deg, #ff5252 0%, #e30000 50%, #900000 100%);
+  --grad-hero:    linear-gradient(135deg, #ffffff 0%, #fff5f5 50%, #fff0f0 100%);
+  --grad-card:    linear-gradient(145deg, #ffffff, #fff9f9);
+  --grad-dark:    linear-gradient(180deg, #f8f7f7 0%, #ffffff 100%);
+
+  /* Compatibilidad de variables anteriores */
+  --neon-primary:  #e30000;
+  --neon-violet:   #b50000;
+  --neon-cyan:     #ff4444;
+  --neon-gold:     #e85d00;
+  --neon-green:    #16a34a;
+  --neon-pink:     #ff4d4d;
+
+  /* Sombras suaves (light mode) */
+  --glow-primary:      0 2px 20px rgba(227,0,0,0.2), 0 0 0 1px rgba(227,0,0,0.12);
+  --glow-cyan:         0 2px 20px rgba(255,68,68,0.18);
+  --glow-gold:         0 2px 20px rgba(232,93,0,0.18);
+  --glow-card:         0 2px 12px rgba(0,0,0,0.06), 0 0 0 1px rgba(0,0,0,0.05);
+  --glow-card-hover:   0 8px 32px rgba(0,0,0,0.10), 0 0 0 1px rgba(227,0,0,0.15);
+  --shadow-brutal:     4px 4px 0px rgba(227,0,0,0.25);
+
+  /* Tipografía */
+  --font-sans:    'Inter', system-ui, sans-serif;
+  --font-display: 'Outfit', 'Inter', sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+
+  /* Animaciones */
+  --ease-bounce:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth:  cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out:     cubic-bezier(0, 0, 0.2, 1);
+  --dur-fast:     0.15s;
+  --dur-base:     0.25s;
+  --dur-slow:     0.4s;
+
+  /* Radios */
+  --r-sm:   8px;
+  --r-md:   14px;
+  --r-lg:   20px;
+  --r-xl:   28px;
+  --r-full: 9999px;
+
+  /* Admin — blanco con rojo */
+  --admin-bg:      #f4f3f3;
+  --admin-surface: #ffffff;
+  --admin-card:    #ffffff;
+  --admin-border:  rgba(0,0,0,0.08);
+  --admin-text:    #1a1a1a;
+  --admin-muted:   #777777;
+}
